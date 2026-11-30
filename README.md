@@ -12,10 +12,10 @@ Customize the view using query parameters in the URL:
 | `schools` | `true`, `1`, `yes`, `false` | `false` | Shows or hides markers for **ASCEND Middle School**, **Claremont Middle School**, and **West Oakland Middle School**. |
 
 **Examples:**
-- `index.html` — Food insecurity (default) vs. 1937 redlining
-- `index.html?data=asthma` — Asthma rates vs. 1937 redlining
-- `index.html?data=food&schools=true` — Food insecurity vs. 1937 redlining with school markers
-- `index.html?data=asthma&schools=true` — Asthma rates vs. 1937 redlining with school markers
+- `index.html` — [Food insecurity (default) vs. 1937 redlining](https://wise-community.github.io/redlining-comparison-maps/)
+- `index.html?data=asthma` — [Asthma rates vs. 1937 redlining](https://wise-community.github.io/redlining-comparison-maps/?data=asthma)
+- `index.html?data=food&schools=true` — [Food insecurity vs. 1937 redlining with school markers](https://wise-community.github.io/redlining-comparison-maps/?data=food&schools=true)
+- `index.html?data=asthma&schools=true` — [Asthma rates vs. 1937 redlining with school markers](https://wise-community.github.io/redlining-comparison-maps/?data=asthma&schools=true)
 
 ## Features
 
